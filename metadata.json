@@ -1,0 +1,6 @@
+{
+  "name": "Stitchy Style — Custom Clothing Remake Studio",
+  "description": "Custom clothing upcycling studio, smart material style advisor, and remake order builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
